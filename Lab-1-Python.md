@@ -8,3 +8,4 @@ Configuration: Python 3.6.4, PyCharm version 2017.3.3
 
 Input/Output:
 1) Validation of password:
+(https://github.com/mohdszain/CS5590-PythonDL/blob/10521be5b74530a0a75665a973cf14d67304360b/Lab%201/Documentation/validate.jpg)
