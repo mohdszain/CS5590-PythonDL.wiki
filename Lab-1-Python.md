@@ -1,1 +1,10 @@
-Welcome to the CS5590-PythonDL wiki!
+Author: Shajee Uddin Zain Mohammed
+
+Objective: To learn the basic concepts of the python language.
+
+Features: To validate a password; to find a middle word of a sentence, longest word of a sentence, reverse of a sentence; to find a triplets whose sum is zero; to find the common and uncommon from two lists.
+
+Configuration: Python 3.6.4, PyCharm version 2017.3.3
+
+Input/Output:
+1) Validation of password:
