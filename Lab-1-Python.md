@@ -1,4 +1,4 @@
-**Author:**Shajee Uddin Zain Mohammed
+**Author:** Shajee Uddin Zain Mohammed
 
 **Objective:** To learn the basic concepts of the python language.
 
