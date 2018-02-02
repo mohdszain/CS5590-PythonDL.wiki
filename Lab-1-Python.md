@@ -1,4 +1,4 @@
-### Author:
+**Author:**
 Shajee Uddin Zain Mohammed
 
 **Objective:** To learn the basic concepts of the python language.
@@ -46,8 +46,8 @@ c. Reverse of a word
 **Limitation**
 1) In validation of password, the password must contain at least one upper case, lower case, a number, one special characters such as [$@!*]. Spaces are not accepted.
 2) In finding middle word its recommended to use only one statement, paragraphs are not recommended.
-
+3) While entering inputs for the triplets make sure you should the numbers by spaces instead of using commas','.
 **References**
-www.geeksforgeeks.org
-www.stackoverflow.com
-www.w3schools.com
+www.geeksforgeeks.org;
+www.stackoverflow.com;
+www.w3schools.com.
