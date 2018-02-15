@@ -44,6 +44,6 @@ Select a file you want to execute.
 Right click on mouse then select run "filename".
 Enter the input and check the results
 
-Limitation
+**Limitation**
 
-References
+**References**
