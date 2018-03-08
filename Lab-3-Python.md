@@ -11,6 +11,7 @@
 
 ![](https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/LDA.jpg)
 ![](https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/LDA_op.JPG)
+![](https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/LDA.png)
 
 2) Support Vector Machine
 
