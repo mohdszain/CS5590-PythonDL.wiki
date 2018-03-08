@@ -48,7 +48,7 @@ Here accuracy of the linear kernel is more than the Rbf because linear kernel is
 3)Natural Language Processing:
 
 ![](https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/lemSn.JPG)
-https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/lemsn1.JPG
+![](https://github.com/mohdszain/CS5590-PythonDL/blob/master/Lab3/Documentation/lemsn1.JPG)
 
 Here you can see that first we are reading a text file and tokenization the sentences and these sentences are again tokenized into word.Then we are lemmatizing the words i.e, grouping Nouns, verbs, adjectives and adverbs are grouped into sets of cognitive synonyms.Then we are applying the bigram to the text file and finding out the top 5 most repeated bigrams. Using this bigram I'm extracting the sentences with these words and grouping the sentences with the most frequent bigrams.
 
