@@ -58,5 +58,8 @@ Clone the file on your computer. Download Python 3.6.4 and PyCharm IDE on your P
 
 **Limitation**
 
+The Clusters cannot be divided in more than 3 since they overlap for more than 3 clusters.
+The accuarcy of the rbf kernel doesnot increase for this dataset used in the program. We need large dataset.
+The text file must be punctuation free as the punctuation are repeated constantly so we get most bigrams with the punctuations. 
 
 **References** www.stackoverflow.com; www.python.org.
